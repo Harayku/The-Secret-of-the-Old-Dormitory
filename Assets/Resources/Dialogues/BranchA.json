@@ -1,0 +1,1467 @@
+{
+  "branchId": "A",
+  "title": "The Dormitory Incident",
+  "scenes": [
+    {
+      "sceneId": "DormCommonRoom",
+      "background": "Dorm_CommonRoom_Night",
+      "lines": [
+        {
+          "speaker": "MARA - STUDENT JOURNALIST",
+          "text": "'Sharp and relentless. Driven by a deep need to uncover the hidden failures and secrets of the institution.'",
+          "eventScene": "Character",
+          "value": "HideAll;Mara1:center"
+        },
+        {
+          "speaker": "ALEX - STUDENT LEADER",
+          "text": "'Charismatic. He uses his influence to manage crises and maintain order.'",
+          "eventScene": "Character",
+          "value": "HideAll;Alex21:center"
+        },
+        {
+          "speaker": "RICO - CAMPUS SOCIALITE",
+          "text": "'Loud, bully, easily agitated, and primarily concerned with immediate comfort and avoiding trouble.'",
+          "eventScene": "Character",
+          "value": "HideAll;Rico4:center"
+        },
+        {
+          "speaker": "MARK - RIVAL JOURNALIST",
+          "text": "'Intense and analytical. He approaches every event as evidence to be captured.'",
+          "eventScene": "Character",
+          "value": "HideAll;Mark3:center"
+        },
+        {
+          "speaker": "SOFIA - SCHOLARSHIP STUDENT",
+          "text": "Quiet and conscientious. Her entire future depends on avoiding trouble, making her easily pressured into silence.'",
+          "eventScene": "Character",
+          "value": "HideAll;Sofia1:center"
+        },
+        {
+          "speaker": "LEO - STUDENT DORM RESIDENT",
+          "text": "'The nervous optimist. He desperately tries to inject humor into tense situations.'",
+          "eventScene": "Character",
+          "value": "HideAll;Leo1:center"
+        },
+        {
+          "speaker": "SIMON - PARTY GOER",
+          "text": "'Impatient and self-focused. He views the crisis solely as an annoyance that interferes with his important plans and social life.'",
+          "eventScene": "Character",
+          "value": "HideAll;Simon2:center"
+        },
+        {
+          "speaker": "ETHAN - UPPERCLASSMEN",
+          "text": "'Level-headed and responsible. He instinctively acts to secure safety protocols.'",
+          "eventScene": "Character",
+          "value": "HideAll;Ethan3:center"
+        },
+        {
+          "speaker": " ",
+          "text": ". . .",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": ". . . . . .",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": ". . . . . . . . .",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "Dormitory Common Room - Night... Rain can be heard outside flickering lights.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "MARA",
+          "text": "(The wind howls like a banshee tonight. And the lights keep flickering.) This campus lockdown couldn’t have come at a worse time.",
+          "eventScene": "Character",
+          "value": "Mara1:left"
+        },
+        {
+          "speaker": " ",
+          "text": "Alex stands by the window, looking out, A thoughtful expression on his face...",
+          "eventScene": "Character",
+          "value": "HideAll;Alex1:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "It seems we're truly isolated. The campus security just confirmed the main gates are locked, and the storm has taken out the landlines. Cell service is spotty at best.",
+          "eventScene": "Character",
+          "value": "Mara1:left;Alex1:right"
+        },
+        {
+          "speaker": " ",
+          "text": "Rico is Pacing, Agitated...",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "RICO",
+          "text": "Great, just great! So we're stuck here? No internet, no way out? My PlayStation needs me!",
+          "eventScene": "Character",
+          "value": "Rico1:center"
+        },
+        {
+          "speaker": " ",
+          "text": "Sofia is quietly reading a book in a corner, occasionally grancing up.",
+          "eventScene": "Character",
+          "value": "HideAll;Sofia1:left"
+        },
+        {
+          "speaker": "SOFIA",
+          "text": "*Softly* We should try to conserve power. Who knows how long this will last.",
+          "eventScene": "Character",
+          "value": "Sofia1:left"
+        },
+        {
+          "speaker": " ",
+          "text": "Simon is attempting to get a signal on his phone, grumbling.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "SIMON",
+          "text": "*Annoyed* This is ridiculous. I had plans tonight! Important Plans!",
+          "eventScene": "Character",
+          "value": "Simon1:right"
+        },
+        {
+          "speaker": " ",
+          "text": "Ethan is checking the emergency lights, looking responsible.",
+          "eventScene": "Character",
+          "value": "HideAll;Ethan1:left"
+        },
+        {
+          "speaker": "ETHAN",
+          "text": "Let's make sure all the windows are latched. And we should probably pool our resources for food and water.",
+          "eventScene": "Character",
+          "value": "Ethan1:left"
+        },
+        {
+          "speaker": " ",
+          "text": "Leo Tries to lighten the mood, though he looks a bit nervous.",
+          "eventScene": "Character",
+          "value": "HideAll;Leo1:center"
+        },
+        {
+          "speaker": "LEO",
+          "text": "Hey, at least we're all together, right? a little dorm sleepover! We can tell ghost stories! haha",
+          "eventScene": "Character",
+          "value": "HideAll;Leo2:right"
+        },
+        {
+          "speaker": " ",
+          "text": "Mark, Ever Intense, Is sketching something in a small notebook, his eyes darting around.",
+          "eventScene": "Character",
+          "value": "Mark1:left"
+        },
+        {
+          "speaker": "MARK",
+          "text": "Interesting... The Perfect Conditions for a story. PLV Dormitory Accident history practically writes itself.",
+          "eventScene": "Character",
+          "value": "Mark1:left"
+        },
+        {
+          "speaker": "MARA",
+          "text": "Ghost Stories? We Might be living alone. There's a strange tension in the air tonight, even beyond the storm. I need to keep my head straight.",
+          "eventScene": "Character",
+          "value": "Mara2:right"
+        },
+        {
+          "speaker": " ",
+          "text": "Suddenly, a loud crash comes from upstrairs. everyone jumps.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "RICO",
+          "text": "What was that?!",
+          "eventScene": "Character",
+          "value": "Rico2:left"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "It sounded like it came from the second floor. Let's go investigate. Mara, stay close.",
+          "eventScene": "Character",
+          "value": "Alex2:right"
+        },
+        {
+          "speaker": " ",
+          "text": "Alex Starts to move towards the stairs. Mara Hesitates for a moment, A gut Feeling telling Her Something is wrong.",
+          "eventScene": "Character",
+          "value": "HideAll;Mara3:center"
+        },
+        {
+          "speaker": "MARA",
+          "text": "My Instincts are screaming at me. This isn't just a falling book. This feels like the start of something we tried to forget.",
+          "eventScene": "Character",
+          "value": "HideAll;Mara3:left"
+        }
+      ],
+      "choices": [
+        {
+          "id": "choice_1",
+          "question": "Follow Alex upstairs",
+          "options": [
+            {
+              "id": "A",
+              "text": "Follow Alex upstairs immediately.",
+              "cutscene": "FollowAlex",
+              "nextScene": "SecondFloorHallway"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "SecondFloorHallway",
+      "background": "SecondFloor_Hallway_Dark",
+      "lines": [
+        {
+          "speaker": " ",
+          "text": "Second Floor Hallway... It's so darker than the room, with long shadows...",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "MARA",
+          "text": "It’s so dark up here…",
+          "eventScene": "Character",
+          "value": "Mara36:left"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Stay behind me.",
+          "eventScene": "Character",
+          "value": "HideAll;Alex4:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Rico, Leo, check the rooms on the left.",
+          "eventScene": "Character",
+          "value": "HideAll;Alex5:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Simon, Ethan, the right.",
+          "eventScene": "Character",
+          "value": "HideAll;Alex6:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Sofia, Mark, stay with Mara and me.",
+          "eventScene": "Character",
+          "value": "HideAll;Alex7:right"
+        },
+        {
+          "speaker": " ",
+          "text": "They carefully move towards a slightly ajar door. as alex pushes it open...",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "A Grotesque scene they see...",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "A body of a friend? Chloe lies on the floor, surrounded by scattered papers...",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "An old, Tarnished necklace is placed on the victim's chest...",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "Mara is gasping, covering her mouth",
+          "eventScene": "Character",
+          "value": "HideAll;Mara7:left"
+        },
+        {
+          "speaker": "MARA",
+          "text": "Oh my god!?",
+          "eventScene": "Character",
+          "value": "HideAll;Mara7:left"
+        },
+        {
+          "speaker": " ",
+          "text": "Sofia Screams, A high-pitched sound of horror.",
+          "eventScene": "Character",
+          "value": "Sofia4:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "No... No.. No way!?",
+          "eventScene": "Character",
+          "value": "HideAll;Alex18:left"
+        },
+        {
+          "speaker": " ",
+          "text": "Alex Stepping forward, Examining the scene",
+          "eventScene": "Character",
+          "value": "HideAll;Alex20:left"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "A Necklace... this is an old necklace. And these papers... They look like old school records.",
+          "eventScene": "Character",
+          "value": "Alex19:left"
+        },
+        {
+          "speaker": "MARK",
+          "text": "A calling card. A message.",
+          "eventScene": "Character",
+          "value": "Mark2:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "This isn’t random. Someone did this. And they left a clue.",
+          "eventScene": "Character",
+          "value": "HideAll;Mara4:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "This Necklace... I've seen it in the archives about Eliza's Case. This is Connected.",
+          "eventScene": "Character",
+          "value": "Mara12:right"
+        },
+        {
+          "speaker": "SOFIA",
+          "text": "Let's call police!? *shocked of horror she seen*",
+          "eventScene": "Character",
+          "value": "Sofia6:left"
+        },
+        {
+          "speaker": "RICO",
+          "text": "Yeah, call the police the killer may be around here, maybe we're next to be attacked.",
+          "eventScene": "Character",
+          "value": "Rico3:right"
+        },
+        {
+          "speaker": "SIMON",
+          "text": "But there's no signal to call the police...",
+          "eventScene": "Character",
+          "value": "Simon3:left"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "We need to Investigate right now, Let's split by Pair.",
+          "eventScene": "Character",
+          "value": "HideAll;Alex15:center"
+        }
+      ],
+      "choices": [
+        {
+          "id": "BA1",
+          "question": "Investigative Action",
+          "options": [
+            {
+              "id": "RA1",
+              "text": "Publicly accuse Alex of manipulating the group split.",
+              "nextScene": "RouteA1"
+            },
+            {
+              "id": "RB1",
+              "text": "Discreetly pocket the necklace.",
+              "nextScene": "RouteB1"
+            },
+            {
+              "id": "RC1",
+              "text": "Demand Mark photograph the scene immediately.",
+              "nextScene": "RouteC1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "RouteA1",
+      "background": "SecondFloor_Hallway",
+      "lines": [
+        {
+          "speaker": "MARA",
+          "text": "Alex, why did you send people in pairs to different areas? you just found a body...",
+          "eventScene": "Character",
+          "value": "HideAll;Alex15:right;Mara37:left"
+        },
+        {
+          "speaker": "MARA",
+          "text": "We Should have stayed together. are you trying to scatter us, or maybe just point us in a specific direction?",
+          "eventScene": "Character",
+          "value": "Mara38:left"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Mara, you're letting your paranoia take over! I'm taking charge because no one else is!",
+          "eventScene": "Character",
+          "value": "Mara39:left;Alex23:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "We need maximum coverage to ensure no one else is hurt, and to find a way to contact help.",
+          "eventScene": "Character",
+          "value": "Alex21:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "We've had enough tragedy here. We all remember Eliza...",
+          "eventScene": "Character",
+          "value": "Alex23:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "This isn't the time to chase some conspiracy theory.",
+          "eventScene": "Character",
+          "value": "Alex24:right"
+        },
+        {
+          "speaker": "RICO",
+          "text": "*Agitated* Just stop talking about Eliza, man! We buried that I don't care about coverage",
+          "eventScene": "Character",
+          "value": "Rico7:left;Alex21:right"
+        },
+        {
+          "speaker": "RICO",
+          "text": "I just want to get out of here before whatever did that comes back!",
+          "eventScene": "Character",
+          "value": "Rico8:left"
+        },
+        {
+          "speaker": "ETHAN",
+          "text": "Alex is right, we need a plan. But Mara has a point about staying together.",
+          "eventScene": "Character",
+          "value": "Ethan4:right"
+        },
+        {
+          "speaker": "ETHAN",
+          "text": "Let's at least check the next room down the hall, all of us, before spreading out.",
+          "eventScene": "Character",
+          "value": "Ethan5:right"
+        },
+        {
+          "speaker": "SOFIA",
+          "text": "She has a point Alex.",
+          "eventScene": "Character",
+          "value": "HideAll;Sofia6:left"
+        }
+      ],
+      "choices": [
+        {
+          "id": "BARA1",
+          "question": "Press for information",
+          "options": [
+            {
+              "id": "RA2",
+              "text": "Use Eliza’s name directly.",
+              "nextScene": "RouteA2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "RouteA2",
+      "background": "SecondFloor_Hallway",
+      "lines": [
+        {
+          "speaker": "MARA",
+          "text": "You know exactly what this necklace means. It belonged to Eliza!",
+          "eventScene": "Character",
+          "value": "HideAll;Mara40:left;Alex25:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "This isn't just a murder, Alex! This is a statement! This necklace belonged to Eliza! I saw pictures of her wearing it in the archives!",
+          "eventScene": "Character",
+          "value": "Mara41:left;Alex25:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "Chloe is dead, and the killer marked her with a relic of your past!",
+          "eventScene": "Character",
+          "value": "Mara42:left;Alex25:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Mara, stop! You don't know what you're talking about! Chloe's death is a separate horror!",
+          "eventScene": "Character",
+          "value": "Alex10:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "You have no right to open the wound of Eliza's accident just because of this!",
+          "eventScene": "Character",
+          "value": "Mara13:left;Alex23:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "I know that the 'tragedy' of Eliza's death happened right after she threatened to expose the fraternity's hazing practices!",
+          "eventScene": "Character",
+          "value": "Mara41:left"
+        },
+        {
+          "speaker": "MARA",
+          "text": "You were the one who orchestrated the cover-up! What are you hiding now that a killer is using Eliza's memory to target our friends?",
+          "eventScene": "Character",
+          "value": "Mara42:left"
+        },
+        {
+          "speaker": "LEO",
+          "text": "Oh my god, not this again! If this gets out, we're all ruined! My parents--",
+          "eventScene": "Character",
+          "value": "HideAll;Leo4:right"
+        },
+        {
+          "speaker": " ",
+          "text": "Sofia her whole body trembling with suppressed trauma. of ELIZA'S TRAGEDY",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "her voice shaking but carrying a desperate clarity",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "SOFIA",
+          "text": "Mara! I can't live with this secret a second longer!",
+          "eventScene": "Character",
+          "value": "Sofia5:center"
+        },
+        {
+          "speaker": "SOFIA",
+          "text": "He forced me to sign a false statement right after Eliza died, claiming I saw he alone and distressed.",
+          "eventScene": "Character",
+          "value": "Sofia5:center"
+        },
+        {
+          "speaker": "SOFIA",
+          "text": "He told me he'd ruin me, revoke my scholarship and DESTROY MY FUTURE! if I told the truth about seeing ELIZA RUN FROM HIS FORM ROOM THAT NIGHT!",
+          "eventScene": "Character",
+          "value": "Sofia2:center"
+        },
+        {
+          "speaker": "SOFIA",
+          "text": "I was too scared to speak. But look at Chloe! I won't let him kill anyone else!",
+          "eventScene": "Character",
+          "value": "Sofia5:center"
+        },
+        {
+          "speaker": "MARK",
+          "text": "That's the lead. The cover-up of Eliza's Death is the motive for chloe's murder!",
+          "eventScene": "Character",
+          "value": "HideAll;Mark7:left;Sofia5:right"
+        },
+        {
+          "speaker": "MARK",
+          "text": "The killer is silencing those who knew about Eliza!",
+          "eventScene": "Character",
+          "value": "Mark1:left;Sofia2:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "*Yelling, his voice cracking* Sofia!!! Shut Up! Don't you dare ruin everything!",
+          "eventScene": "Character",
+          "value": "HideAll;Alex27:left;Sofia2:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "I have a witness! Sofia's testimony is the key to both the murder tonight and the cover-up a year ago! We need to move!",
+          "eventScene": "Character",
+          "value": "Mara17:center"
+        }
+      ],
+      "choices": [
+        {
+          "id": "BARA2",
+          "question": "Secure witnesses",
+          "options": [
+            {
+              "id": "RA3",
+              "text": "Lead Sofia to safety.",
+              "nextScene": "RouteA3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "RouteA3",
+      "background": "Abandoned_Classroom",
+      "lines": [
+        {
+          "speaker": " ",
+          "text": "Mara's Friend go into a dusty abandoned classroom nearby, quickly jamming a chair under the handle against the door. While Alex is on the loose...",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "MARK",
+          "text": "We Have him! This is a full confession trail! The initial incident with Eliza was an accidental homicide masked by privilege",
+          "eventScene": "Character",
+          "value": "HideAll;Mark7:left"
+        },
+        {
+          "speaker": "MARK",
+          "text": "The killer is systematically silencing the witnesses!",
+          "eventScene": "Character",
+          "value": "HideAll;Mark1:left"
+        },
+        {
+          "speaker": "LEO",
+          "text": "*Terrified* But Alex. He's crazy, He just killed Chloe to protect a lie about Eliza! He'll coming for us next!",
+          "eventScene": "Character",
+          "value": "HideAll;Leo3:right"
+        },
+        {
+          "speaker": "ETHAN",
+          "text": "I saw Alex run towards the administrative wing. He's goint to the records room.",
+          "eventScene": "Character",
+          "value": "HideAll;Ethan1:left"
+        },
+        {
+          "speaker": "SOFIA",
+          "text": "He said he hid the original complaint files Eliza filed in the Old Library archives.",
+          "eventScene": "Character",
+          "value": "Ethan3:left;Sofia3:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "Ethan, Leo, stay here. Protect Sofia and these statements. Mark and Simon keep trying for signal...",
+          "eventScene": "Character",
+          "value": "HideAll;Mara20:left"
+        },
+        {
+          "speaker": "MARA",
+          "text": "Rico, come with me. We have to stop Alex. Those records are the last piece of the cover-up he can destroy.",
+          "eventScene": "Character",
+          "value": "Rico4:right"
+        }
+      ],
+      "choices": [
+        {
+          "id": "BARA3",
+          "question": "Find Alex",
+          "options": [
+            {
+              "id": "RA4",
+              "text": "Find Alex",
+              "nextScene": "RouteA4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "RouteA4",
+      "background": "Old_Library",
+      "lines": [
+        {
+          "speaker": " ",
+          "text": "In Old Library's archive room. Alex is frantically using a lighter to incinerate stacks of old files related to Eliza's original complaint.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "*Desperate, Fueled By Mania* You can't stop me! The Truth will Die with these Files! Chloe and the others. They asked too many questions!",
+          "eventScene": "Character",
+          "value": "Alex28:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I had to protect my family, My future! Eliza ruined everything!",
+          "eventScene": "Character",
+          "value": "Alex10:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I AM THE ARCHIVIST!",
+          "eventScene": "Character",
+          "value": "Alex28:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "It's Over, Alex. Sofia and Leo have already written down everything.",
+          "eventScene": "Character",
+          "value": "Mara43:left"
+        },
+        {
+          "speaker": "MARA",
+          "text": "The police will know the truth. The cover-up is finished!",
+          "eventScene": "Character",
+          "value": "Mara44:left"
+        },
+        {
+          "speaker": " ",
+          "text": "Alex Screaming, lunging toward the files and Mara",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "YOU'RE ALL JUST COLLATERAL DAMAGE!",
+          "eventScene": "Character",
+          "value": "Alex29:right"
+        },
+        {
+          "speaker": " ",
+          "text": "Mara shoves the chair, buying a split second, but Alex swats it aside, moving maniacal energy",
+          "eventScene": "Character",
+          "value": "Mara44:left"
+        },
+        {
+          "speaker": " ",
+          "text": "seizing the remaining bundle of Eliza's files and trying to lit them.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "MARA",
+          "text": "Rico Stop him! He's destroying the proof!",
+          "eventScene": "Character",
+          "value": "Mara45:left"
+        },
+        {
+          "speaker": " ",
+          "text": "Rico scrambles, pulling the small, red extinguisher. He yanks the pin and activates, bathing Alex in a shocking, suffocating cloud of white chemical.",
+          "eventScene": "Character",
+          "value": "HideAll;Rico6:center"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "*chokey sound* AAAAA----",
+          "eventScene": "Character",
+          "value": "HideAll;Rico9:left;Alex22:right"
+        },
+        {
+          "speaker": " ",
+          "text": "Alex stumbles blindly, his clothes quickly saturated with the chemical dust. The sudden shock and temporary blindness are too much.",
+          "eventScene": "Character",
+          "value": "HideAll;Alex22:right"
+        },
+        {
+          "speaker": " ",
+          "text": "He trips backward over the scattered files. He collapses into the tall metal shelving, causing cascade of archival boxes and dusty volumes to crash down onto him,",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "physically pinning him beneath the evidence of the history he tried to hide.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "Police Sirens Can be Heard Faintly in the Distance, Mark Managed to get a signal out.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "Mara stood silently as detective confirmed the confession.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "Alex orchestrated it all the fatal bullying of Eliza, the cover-up, and the subsequent murders to silence witnesses.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "Every meticulously gathered piece of evidence, combined with the corroborate statements of Sofia and Leo, had broken him...",
+          "eventScene": "Character",
+          "value": "HideAll"
+        }
+      ],
+      "choices": [
+        {
+          "id": "BARA3",
+          "question": "Route A Ending",
+          "options": [
+            {
+              "id": "RA4",
+              "text": "Next",
+              "cutscene": "RouteAEnding",
+              "nextScene": "RouteAEnding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "RouteB1",
+      "background": "SecondFloor_Hallway",
+      "lines": [
+        {
+          "speaker": " ",
+          "text": "While the other's panicking, Mara pick up the tarnished necklace. The proof of Eliza's death used to mark Chloe.",
+          "eventScene": "Character",
+          "value": "HideAll;Mara47:center"
+        },
+        {
+          "speaker": "MARA",
+          "text": "This is evidence, Alex. The only thing tying the two tragedies together. And now it belongs to me.",
+          "eventScene": "Character",
+          "value": "HideAll;Mara46:left"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "*Whisper* Intriguing, You chose to secure the proof and understand the power it represents.",
+          "eventScene": "Character",
+          "value": "Mara1:left;Alex21:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "Rico is panicking. He's talking too loud about the police. He's the obvious target.",
+          "eventScene": "Character",
+          "value": "Mara48:left;Alex21:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "He Bullied Eliza who own this necklace and panicked when saw the body, But we need more than panic; we need evidence...",
+          "eventScene": "Character",
+          "value": "Mara49:left;Alex25:right"
+        },
+        {
+          "speaker": "LEO",
+          "text": "Simon, just sit down! Pacing isn't helping.",
+          "eventScene": "Character",
+          "value": "HideAll;Leo1:right"
+        },
+        {
+          "speaker": "SIMON",
+          "text": "I am not sitting here while that thing is down the hall! This is insane!",
+          "eventScene": "Character",
+          "value": "Simon3:left"
+        },
+        {
+          "speaker": "ETHAN",
+          "text": "Both of you, quiet. We need to focus on barricading--",
+          "eventScene": "Character",
+          "value": "Ethan2:center"
+        },
+        {
+          "speaker": " ",
+          "text": "Alex cutting off ethan's voice, his focus fixed on Mara",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Rico. He's Panicking the loudest. He has a track record of erratic behavior.",
+          "eventScene": "Character",
+          "value": "Alex5:center"
+        },
+        {
+          "speaker": "MARA",
+          "text": "*Whisper to Alex* If I help you frame him, I need the full story-everything about Eliza. The truth behind the cover-up.",
+          "eventScene": "Character",
+          "value": "HideAll;Mara39:left;Alex23:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "The names you protected. This is my insurance.",
+          "eventScene": "Character",
+          "value": "Mara50:left;Alex26:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "*nod* Done. The full truth, secured by your silence. We need to move now. RIco left his backpack in dorm.",
+          "eventScene": "Character",
+          "value": "Mara50:left;Alex28:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "We place the evidence in his bag. It connects him to the Eliza's Case and make him look obsessed with Eliza. But Mark is still watching.",
+          "eventScene": "Character",
+          "value": "Mara37:left;Alex21:right"
+        },
+        {
+          "speaker": "MARK",
+          "text": "*suspiciously* Mara? Alex? What are you two discussing? We should be back with the others.",
+          "eventScene": "Character",
+          "value": "HideAll;Mark8:left"
+        },
+        {
+          "speaker": "MARA",
+          "text": "We're coming!",
+          "eventScene": "Character",
+          "value": "Mara51:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "He sees us talking. Let's make this quick. Survival requires sacrifices.",
+          "eventScene": "Character",
+          "value": "HideAll;Mara52:left;Alex28:right"
+        }
+      ],
+      "choices": [
+        {
+          "id": "BARB1",
+          "question": "Framing choice",
+          "options": [
+            {
+              "id": "RB2",
+              "text": "Agree to frame Rico.",
+              "cutscene": "RicoFraming",
+              "nextScene": "RouteB2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "RouteB2",
+      "background": "Dorm_CommonRoom_Night",
+      "lines": [
+        {
+          "speaker": " ",
+          "text": "Mara and Alex executed their plan swiftly. easily placing the tarnished necklace deep inside Rico Bag.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "When the police arrived, Alex immediately pointed officers toward Rico, mentioning his extreme panic.",
+          "eventScene": "Character",
+          "value": "Alex30:center"
+        },
+        {
+          "speaker": " ",
+          "text": "When Police investigate Rico and his belongings they saw the evidence inside of it.",
+          "eventScene": "Character",
+          "value": "HideAll;Alex13:center"
+        },
+        {
+          "speaker": "RICO",
+          "text": "*Staggering back* Wait, what are you talking about? I didn't touch anything! SOFIA, YOU SAW ME!",
+          "eventScene": "Character",
+          "value": "HideAll;Alex13:left;Rico5:right"
+        },
+        {
+          "speaker": "SOFIA",
+          "text": "I... I don't know...",
+          "eventScene": "Character",
+          "value": "Sofia5:left"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "*He's voice is devoid of emotion* You should have listened when I told you to stay put, RICO.",
+          "eventScene": "Character",
+          "value": "Alex13:left"
+        },
+        {
+          "speaker": " ",
+          "text": "Rico's frantic, incoherent shouts were immediately dismissed as the desperate ramblings of a guilty man.",
+          "eventScene": "Character",
+          "value": "HideAll;Rico9:center"
+        },
+        {
+          "speaker": " ",
+          "text": "The discovert of Eliza's necklace inside his personal was all the physical proof the police needed. Rico was charged with the double murder.",
+          "eventScene": "Character",
+          "value": "Rico9:center"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "We bound now, Mara. By this Secret. Forever. You're part of THE ARCHIVIST'S LEGACY NOW.",
+          "eventScene": "Character",
+          "value": "HideAll;Alex26:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "Rico... He didn't deserve that. But I couldn't let them find out about what we did.",
+          "eventScene": "Character",
+          "value": "Mara49:left"
+        },
+        {
+          "speaker": " ",
+          "text": "Mara got the full truth about Eliza and secured her professional future... but at the cost of Rico's freedom and her soul.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        }
+      ],
+      "choices": [
+        {
+          "id": "BARB2",
+          "question": "Route B Ending",
+          "options": [
+            {
+              "id": "RB3",
+              "text": "next",
+              "cutscene": "RouteBEnding",
+              "nextScene": "RouteBEnding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "RouteC1",
+      "background": "SecondFloor_Hallway",
+      "lines": [
+        {
+          "speaker": "MARA",
+          "text": "*Grabbing Mark* Forget pairs! Mark your phone! Get close and get pictures of the body and the necklace NOW! We need undeniable proof!",
+          "eventScene": "Character",
+          "value": "HideAll;Mara53:left"
+        },
+        {
+          "speaker": "MARK",
+          "text": "Right! Scoop of the century!",
+          "eventScene": "Character",
+          "value": "Mark7:left"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "Stop! You are contaminating the scene!",
+          "eventScene": "Character",
+          "value": "Alex24:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "You're worried about contamination, Alex? Or are you worried about the ELIZA connection? We need leverage!",
+          "eventScene": "Character",
+          "value": "Mara38:left;Alex23:right"
+        },
+        {
+          "speaker": "RICO",
+          "text": "*Shouting, Panicked* STOP TAKING PICTURES! If this gets out, my parents will kill me! You'll ruin us all!",
+          "eventScene": "Character",
+          "value": "Mark9:left;Rico3:right"
+        },
+        {
+          "speaker": " ",
+          "text": "Rico lunges at Mark, Rico's Desperate shout and the struggle over the phone creates an immediate, chaotic distraction.",
+          "eventScene": "Character",
+          "value": "Mark9:left;Rico3:right"
+        },
+        {
+          "speaker": " ",
+          "text": "Everyone is in chaos the little source from the window covered by the curtain, In that second, an unseen figure emerges from the deep shadow",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "Rico collapses, A heavy, old ceramic vase is shattered nearby on the floor, and a dark bloom of blood spreads quickly on his shirt.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "The killer used the chaos to strike and blend back into the darkness.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "ETHAN",
+          "text": "Oh god! RICO!",
+          "eventScene": "Character",
+          "value": "Ethan3:left"
+        },
+        {
+          "speaker": "SOFIA",
+          "text": "(Letting out a strangled sound of HORROR)",
+          "eventScene": "Character",
+          "value": "Sofia4:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The Killer is still here! Everyone, against the wall! Now!",
+          "eventScene": "Character",
+          "value": "HideAll;Alex29:right"
+        },
+        {
+          "speaker": " ",
+          "text": "Rico's death plunges the group into extreme terror. The killer struck quickly and silently and remains unknown.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "While Cold body of Rico lies the floor Mara accused Simon.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "MARA",
+          "text": "Simon! You and Rico have history. You were constantly  arguing about his noise, his behavior!",
+          "eventScene": "Character",
+          "value": "Mara41:left"
+        },
+        {
+          "speaker": "SIMON",
+          "text": "Me?! I was trying to get a signal! I hated his music, but I didn't kill him! are you insane?!",
+          "eventScene": "Character",
+          "value": "Simon1:right"
+        }
+      ],
+      "choices": [
+        {
+          "id": "BARC1",
+          "question": "Interrogation choice",
+          "options": [
+            {
+              "id": "RC2",
+              "text": "Drag Simon to basement for rough interrogation.",
+              "nextScene": "RouteC2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "RouteC2",
+      "background": "Basement",
+      "lines": [
+        {
+          "speaker": " ",
+          "text": "Mara, Mark and Ethan dragged a struggling Simon, along with a terrified Sofia and Leo, away from the scene of Rico's death. While Alex is trying to find help",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "SIMON",
+          "text": "*Whining* Get off me! This assault! My dad is a trustee you're going to regret this!",
+          "eventScene": "Character",
+          "value": "Simon1:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "*Relentless* Shut up about your dad, Simon. CHLOE IS DEAD. RICO IS DEAD.",
+          "eventScene": "Character",
+          "value": "Mara41:left"
+        },
+        {
+          "speaker": "MARA",
+          "text": "They died because someone is silencing witnesses to Eliza's tragedy. And you were checking your phone nearby when it happened.",
+          "eventScene": "Character",
+          "value": "Mara42:left;Simon4:right"
+        },
+        {
+          "speaker": "ETHAN",
+          "text": "*Disbelief* Mara, we don't know who the killer is. We need to stay calm",
+          "eventScene": "Character",
+          "value": "Ethan5:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "I know who it is, Ethan! Simon, you were obsessed with your 'important plans' tonight. You were checking for signal near the stairwell earlier, weren't you?",
+          "eventScene": "Character",
+          "value": "Mara41:left;Simon4:right"
+        },
+        {
+          "speaker": "SIMON",
+          "text": "Of course! I had a date!",
+          "eventScene": "Character",
+          "value": "Mara42:left;Simon1:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "And who did you see down here by the utility door, talking to himself?",
+          "eventScene": "Character",
+          "value": "Mara37:left;Simon4:right"
+        },
+        {
+          "speaker": "SIMON",
+          "text": "What? Who?",
+          "eventScene": "Character",
+          "value": "Simon1:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "Don't lie, Simon! You were trying to get a signal, and you saw Alex down here. What did he say?,",
+          "eventScene": "Character",
+          "value": "Mara42:left;Simon1:right"
+        },
+        {
+          "speaker": "SIMON",
+          "text": "I—I don't know! He was just... talking. He said something about needing 'the key to the past.' And he wasn't trying to call anyone, he was just pacing!",
+          "eventScene": "Character",
+          "value": "Mara48:left;Simon1:right"
+        },
+        {
+          "speaker": "MARK",
+          "text": "'Key to the past.' That has to mean the archives. The Eliza files. He was preparing to destroy the original evidence.",
+          "eventScene": "Character",
+          "value": "HideAll;Mark1:left"
+        },
+        {
+          "speaker": "SOFIA",
+          "text": "*Softly* That's where he hid Eliza's complaint records. He told me... he was the only one who had the key.",
+          "eventScene": "Character",
+          "value": "Sofia2:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "Alex wasn't searching for help; he was preparing for a clean-up! He killed Chloe to stop her from talking, and he killed Rico because he panicked and exposed the danger! The archives are his last weakness!",
+          "eventScene": "Character",
+          "value": "HideAll;Mara49:left"
+        },
+        {
+          "speaker": "LEO",
+          "text": "So, he's coming here? To destroy the files?",
+          "eventScene": "Character",
+          "value": "Mara39:left;Leo1:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "No. He's going to the Old Library. It's the only way to completely erase the paper trail.",
+          "eventScene": "Character",
+          "value": "Mara18:left;Leo2:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "We have enough to expose him. We need to beat him there and catch him in the act.",
+          "eventScene": "Character",
+          "value": "HideAll;Mara50:left"
+        },
+        {
+          "speaker": " ",
+          "text": "Mara, find alex in the Old Library but alex is gone. Now she tried enters the rooftop and finds Alex standing near the edge of the roof, surrounded by small piles of shredded paper.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        }
+      ],
+      "choices": [
+        {
+          "id": "BARC2",
+          "question": "Confront Alex",
+          "options": [
+            {
+              "id": "RC3",
+              "text": "Confront Alex",
+              "nextScene": "RouteC3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "RouteC3",
+      "background": "Rooftop",
+      "lines": [
+        {
+          "speaker": " ",
+          "text": "She found him on the rooftop, moments after to shred the last of Eliza’s records.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "The cub reporter. You're always chasing the wrong story, Mara. I destroyed it. The past is gone. No one will ever prove the hazing, or the cover-up. It's dust.",
+          "eventScene": "Character",
+          "value": "Alex13:left"
+        },
+        {
+          "speaker": "MARA",
+          "text": "You destroyed the paper, Alex. But you confessed to the crime. This photo is a timestamp of the killer's trophy, left on Chloe's body.",
+          "eventScene": "Character",
+          "value": "Alex12:left;Mara11:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "You used Rico's panic to murder him and silence another witness, And Simon saw you talking about the 'key to the past.' You weren't trying to contact help, you were cleaning up your tracks.",
+          "eventScene": "Character",
+          "value": "Alex31:left;Mara8:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "You let Rico die just to get that picture! You chose the scoop over a life! You want justice? You ruined your own soul for it! You are just as cold-blooded as I am!",
+          "eventScene": "Character",
+          "value": "Alex13:left;Mara22:right"
+        },
+        {
+          "speaker": "MARA",
+          "text": "You can't destroy the truth, Alex. It's already known. It's already written down. You can't bury it.",
+          "eventScene": "Character",
+          "value": "Alex12:left;Mara8:right"
+        },
+        {
+          "speaker": "ALEX",
+          "text": "I didn't mean to! I just wanted the whispers to stop!",
+          "eventScene": "Character",
+          "value": "Alex27:left"
+        },
+        {
+          "speaker": " ",
+          "text": "Alex instinctively throws his hands up in a final, panicked defensive gesture. Mara, lunging forward with desperate energy to protect the evidence she carries. COLLIDES VIOLENTLY with Alex's retreating body.",
+          "eventScene": "Character",
+          "value": "Alex14:left;Mara21:right"
+        },
+        {
+          "speaker": " ",
+          "text": "The impact sends Alex staggering backward. His heel catches on the loose, rusted edge of the abandoned well hatch.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "He loses his balance and vanishes instantly with a desperate, heavy cry as he drops into the deep, dark shaft below.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "MARA",
+          "text": "ALEX!",
+          "eventScene": "Character",
+          "value": "HideAll;Mara35:center"
+        },
+        {
+          "speaker": " ",
+          "text": "Mara collapses to her knees at the edge, the sound of his impact echoing sickeningly from the depths. She sees Alex, alive, but",
+          "eventScene": "Character",
+          "value": "Mara31:center"
+        },
+        {
+          "speaker": " ",
+          "text": "clearly injured and trapped on a narrow stone ledge far below, completely unable to climb out.",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": " ",
+          "text": "her voice ragged with shock and guilt, her paranoia consume her",
+          "eventScene": "Character",
+          "value": "Mara25:center"
+        },
+        {
+          "speaker": "MARA",
+          "text": "HE'S TRAPPERD. ALEX IS TRAPPED. The secret is contained. Justice.",
+          "eventScene": "Character",
+          "value": "Mara25:center"
+        },
+        {
+          "speaker": "MARA",
+          "text": "NO... NO, I MEAN HE DESERVED IT! HAHAHAHA *Laugh Maniacally*",
+          "eventScene": "Character",
+          "value": "Mara24:center"
+        },
+        {
+          "speaker": "MARA",
+          "text": "HE KILLED ELIZA!, HE KILLED CHLOE!, HE KILLED RICO!",
+          "eventScene": "Character",
+          "value": "Mara16:center"
+        },
+        {
+          "speaker": "MARA",
+          "text": "ALEX! HE'S THE ARCHIVIST - I'M NOT AT FAULT HERE!",
+          "eventScene": "Character",
+          "value": "Mara26:center"
+        }
+      ],
+      "choices": [
+        {
+          "id": "BARC3",
+          "question": "Route C Ending",
+          "options": [
+            {
+              "id": "RC4",
+              "text": "next",
+              "cutscene": "RouteCEnding",
+              "nextScene": "RouteCEnding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "RouteAEnding",
+      "background": "MainMenu",
+      "lines": [
+        {
+          "speaker": "MARA",
+          "text": "(The rain had stopped. Maybe ghosts can finally rest. But the scars... They're permanent. I'll Never forget that night. But at least the truth won)",
+          "eventScene": "Character",
+          "value": "HideAll"
+        }
+      ],
+      "choices": [
+        {
+          "id": "BARA4",
+          "question": "Route A Ending Final",
+          "options": [
+            {
+              "id": "RA5",
+              "text": "End of Route A",
+              "nextScene": "MainMenu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "RouteBEnding",
+      "background": "MainMenu",
+      "lines": [
+        {
+          "speaker": "MARA",
+          "text": "(I'm a PRISONER. This Secret... It will eat me ALIVE...)",
+          "eventScene": "Character",
+          "value": "HideAll"
+        }
+      ],
+      "choices": [
+        {
+          "id": "BARB3",
+          "question": "Route B Ending Final",
+          "options": [
+            {
+              "id": "RB4",
+              "text": "End of Route B",
+              "nextScene": "MainMenu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "RouteCEnding",
+      "background": "MainMenu",
+      "lines": [
+        {
+          "speaker": "MARA",
+          "text": "(*Muttering* They're everywhere. Eliza, and the others they know. They know what I did. I'm just like him.)",
+          "eventScene": "Character",
+          "value": "HideAll"
+        },
+        {
+          "speaker": "MARA",
+          "text": "(Aren't I? THE NEW ARCHIVIST. and they're coming for me.)"
+        }
+      ],
+      "choices": [
+        {
+          "id": "BARC4",
+          "question": "Route C Ending Final",
+          "options": [
+            {
+              "id": "RC5",
+              "text": "End of Route C",
+              "nextScene": "MainMenu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
